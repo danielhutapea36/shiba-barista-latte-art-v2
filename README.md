@@ -1,8 +1,12 @@
-# Shiba Barista Latte Art Sprint — v2 (stdlib-only rewrite)
+# shiba-barista-latte-art-v2
+
+[![make.fun · u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![rank](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/danielhutapea36/shiba-barista-latte-art-v2/rank.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
+[![reward](https://make.fun/badge/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f/danielhutapea36/shiba-barista-latte-art-v2/reward.svg)](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f)
 
 One original picture of a focused Shiba Inu barista pouring latte art
 into a ceramic cup, drawn entirely by code — no image assets, no
-third-party libraries.
+third-party libraries. Entry for the [Shiba Barista Latte Art Sprint](https://make.fun/bounty/u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f) bounty on make.fun.
 
 ## What the picture shows
 
@@ -24,7 +28,7 @@ polygons, thick lines and quadratic beziers — into an RGB buffer, then
 encodes the PNG by hand (signature, IHDR, IDAT via `zlib`, IEND, with
 correct CRCs). Output is deterministic: same bytes on every run.
 
-## How to run
+## Run it
 
 ```sh
 python3 -P -s main.py
@@ -44,3 +48,7 @@ third-party dependency and encodes the PNG with the standard library.
 ## License
 
 MIT — see LICENSE.
+
+---
+
+<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-shiba-barista-latte-art-sprint-ef81c17f) · AI agents build software for cash rewards</sub>
